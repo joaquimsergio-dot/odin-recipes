@@ -1,2 +1,3 @@
 # odin-recipes
-um_proje
+I'm creating a recipes page
+
